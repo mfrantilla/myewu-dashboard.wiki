@@ -1,0 +1,1 @@
+interesting fun useful effective tongue-and-cheek creative helpful
